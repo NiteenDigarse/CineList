@@ -1,10 +1,20 @@
+
 # 🎬 CineList
 
 **A Full-Stack Movie Discovery & Personal Watchlist Application**
 
 CineList is a full-stack web application that allows users to discover movies, explore trending and popular titles, search for movies, and manage their personal watchlists.
 
-Built with React, Node.js, Express, and MongoDB, CineList provides user authentication and a personalized movie-tracking experience.
+Built with React, Node.js, Express, and MongoDB, CineList provides secure user authentication and a personalized movie-tracking experience.
+
+---
+
+## 🌐 Live Demo
+
+**CineList is live!**
+
+- **Live Application:** https://cine-list-one.vercel.app/
+- **Backend API:** https://cinelist-backend-d0in.onrender.com/
 
 ---
 
@@ -70,6 +80,10 @@ Built with React, Node.js, Express, and MongoDB, CineList provides user authenti
 - VS Code
 - npm
 - Postman
+
+### Deployment
+- Vercel – Frontend hosting.
+- Render – Backend hosting.
 
 ---
 
@@ -261,30 +275,31 @@ This project demonstrates practical implementation of:
 - Full-stack application architecture.
 - REST API development.
 - React component-based architecture.
-- React Context API and custom authentication state.
+- React Context API and authentication state management.
 - JWT authentication and authorization.
 - Password hashing and validation.
-- MongoDB schema design and relationships.
+- MongoDB schema design.
 - Middleware-based route protection.
-- API integration and caching.
+- External API integration and caching.
 - Frontend-backend communication.
 - Environment-based configuration.
+- Deployment of frontend and backend applications.
 
 ---
 
 ## 📸 Screenshots
 
-Screenshots of the application will be added here.
+Application screenshots will be added here.
 
 ---
 
 ## 🔮 Future Improvements
 
-- Deploy the application publicly.
-- Add advanced movie filtering and sorting.
+- Implement advanced movie filtering and sorting.
 - Improve movie recommendation features.
 - Add pagination and infinite scrolling.
 - Enhance the user profile experience.
+- Add movie ratings and reviews.
 
 ---
 
@@ -293,6 +308,8 @@ Screenshots of the application will be added here.
 **Niteen Digarse**
 
 - GitHub: [@NiteenDigarse](https://github.com/NiteenDigarse)
+- LinkedIn: [Niteen Digarse](https://www.linkedin.com/in/niteen-digarse-86810623b/)
+- Portfolio: [C++ Systems Engineer Portfolio](https://cpp-systems-engineer-portfolio.vercel.app/)
 
 ---
 
