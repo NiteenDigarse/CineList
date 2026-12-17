@@ -1,0 +1,67 @@
+
+/* Movie Grid */
+.movie-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fill,
+        minmax(190px, 1fr)
+    );
+    gap: 22px;
+    width: 100%;
+}
+
+/* Empty State */
+.empty-state {
+    grid-column: 1 / -1;
+    width: 100%;
+    padding: 54px 20px;
+    border: 1px dashed #393939;
+    border-radius: 16px;
+    background: #151515;
+    color: #aaa;
+    text-align: center;
+}
+
+.empty-state__icon {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.empty-state h3 {
+    color: white;
+    margin: 10px 0 6px;
+    font-size: 20px;
+}
+
+.empty-state p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+    .movie-grid {
+        grid-template-columns: repeat(
+            auto-fill,
+            minmax(170px, 1fr)
+        );
+        gap: 16px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 520px) {
+    .movie-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .empty-state {
+        padding: 40px 15px;
+    }
+
+    .empty-state h3 {
+        font-size: 18px;
+    }
+}

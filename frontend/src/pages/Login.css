@@ -1,0 +1,146 @@
+
+.auth-page {
+    min-height: calc(100vh - 70px);
+    display: grid;
+    place-items: center;
+    padding: 40px 18px;
+    background: radial-gradient(
+        circle at 15% 15%,
+        #391316 0,
+        transparent 34%
+    ), #0d0d0d;
+}
+
+.auth-panel {
+    width: min(100%, 470px);
+    padding: clamp(25px, 5vw, 42px);
+    border: 1px solid #333;
+    border-radius: 18px;
+    background: #171717;
+    box-shadow: 0 24px 70px #0008;
+}
+
+.auth-brand {
+    margin-bottom: 28px;
+    color: white;
+    font-size: 27px;
+    font-weight: 850;
+}
+
+.auth-brand span {
+    color: #e50914;
+}
+
+.auth-panel h1 {
+    margin: 9px 0;
+    color: white;
+    font-size: 32px;
+}
+
+.auth-subtitle {
+    margin: 0;
+    color: #aaa;
+    line-height: 1.6;
+}
+
+.auth-tabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5px;
+    padding: 5px;
+    margin: 25px 0;
+    border-radius: 10px;
+    background: #101010;
+}
+
+.auth-tabs button {
+    padding: 10px;
+    border: 0;
+    border-radius: 7px;
+    background: transparent;
+    color: #aaa;
+    cursor: pointer;
+}
+
+.auth-tabs button.active {
+    background: #333;
+    color: white;
+}
+
+.auth-form {
+    display: grid;
+    gap: 16px;
+}
+
+.auth-form label {
+    display: grid;
+    gap: 7px;
+    color: #ddd;
+    font-size: 13px;
+    font-weight: 650;
+}
+
+.auth-form input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px;
+    border: 1px solid #3d3d3d;
+    border-radius: 8px;
+    outline: none;
+    background: #101010;
+    color: white;
+}
+
+.auth-form input:focus {
+    border-color: #e50914;
+}
+
+.password-field {
+    display: flex;
+    gap: 8px;
+}
+
+.password-field input {
+    flex: 1;
+    min-width: 0;
+}
+
+.password-field button {
+    padding: 0 12px;
+    border: 1px solid #444;
+    border-radius: 8px;
+    background: #252525;
+    color: #ddd;
+    cursor: pointer;
+}
+
+.auth-submit {
+    padding: 13px;
+    border: 0;
+    border-radius: 8px;
+    background: #e50914;
+    color: white;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.auth-error {
+    margin: 0;
+    color: #ff858b;
+    font-size: 13px;
+}
+
+.auth-note {
+    margin: 18px 0 0;
+    color: #858585;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.back-home {
+    display: inline-block;
+    margin-top: 20px;
+    color: #ff777d;
+    text-decoration: none;
+    font-size: 13px;
+}

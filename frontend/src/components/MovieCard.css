@@ -1,0 +1,137 @@
+
+/* Movie Card */
+.movie-card {
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid #292929;
+    border-radius: 14px;
+    background: #191919;
+    color: white;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .movie-card:hover {
+        border-color: #555;
+        box-shadow: 0 12px 28px #0008;
+    }
+}
+
+/* Poster */
+.movie-card__poster-wrap {
+    position: relative;
+    overflow: hidden;
+    background: #242424;
+}
+
+.movie-card__poster {
+    display: block;
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .movie-card:hover .movie-card__poster {
+        transform: scale(1.03);
+    }
+}
+
+/* Rating */
+.movie-card__rating {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    padding: 6px 9px;
+    border-radius: 20px;
+    background: #101010d9;
+    color: #ffd166;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* Card Content */
+.movie-card__body {
+    padding: 13px;
+}
+
+.movie-card__meta {
+    color: #aaa;
+    font-size: 12px;
+    line-height: 1.5;
+    margin-bottom: 7px;
+}
+
+.movie-card h3 {
+    margin: 0 0 7px;
+    color: white;
+    font-size: 16px;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+}
+
+.movie-card p {
+    min-height: 48px;
+    margin: 0 0 13px;
+    color: #aaa;
+    font-size: 12px;
+    line-height: 1.45;
+
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* Watchlist Button */
+.watchlist-button {
+    width: 100%;
+    padding: 10px 9px;
+    border: 1px solid #454545;
+    border-radius: 8px;
+    background: #252525;
+    color: white;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 650;
+    transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.watchlist-button:hover {
+    border-color: #e50914;
+    background: #351719;
+}
+
+.watchlist-button--saved {
+    background: #302020;
+    border-color: #8c252b;
+    color: #ffb3b7;
+}
+
+.watchlist-button--saved:hover {
+    background: #491c20;
+    border-color: #e50914;
+}
+
+/* Keyboard Accessibility */
+.watchlist-button:focus-visible {
+    outline: 2px solid #e50914;
+    outline-offset: 3px;
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    .movie-card__body {
+        padding: 11px;
+    }
+
+    .movie-card h3 {
+        font-size: 15px;
+    }
+
+    .movie-card__meta {
+        font-size: 11px;
+    }
+}

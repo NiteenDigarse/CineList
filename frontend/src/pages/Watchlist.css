@@ -1,0 +1,250 @@
+
+/* Main Page */
+.watchlist-page {
+    min-height: calc(100vh - 70px);
+    padding: 45px 5%;
+    background: #0f0f0f;
+}
+
+/* Header */
+.watchlist-header {
+    margin-bottom: 35px;
+}
+
+.eyebrow {
+    color: #e50914;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.watchlist-header h1 {
+    margin: 12px 0;
+    color: white;
+    font-size: clamp(30px, 5vw, 42px);
+}
+
+.watchlist-header p {
+    color: #aaa;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* Summary */
+.watchlist-summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 35px;
+}
+
+.watchlist-summary div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 22px;
+    border: 1px solid #303030;
+    border-radius: 12px;
+    background: #191919;
+}
+
+.watchlist-summary strong {
+    color: #e50914;
+    font-size: 30px;
+}
+
+.watchlist-summary span {
+    color: #aaa;
+    font-size: 14px;
+}
+
+/* Filters */
+.watchlist-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.watchlist-filters button {
+    padding: 10px 19px;
+    border: 1px solid #383838;
+    border-radius: 7px;
+    background: #191919;
+    color: #ccc;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.watchlist-filters button:hover {
+    border-color: #e50914;
+    color: white;
+}
+
+.watchlist-filters button.active {
+    border-color: #e50914;
+    background: #e50914;
+    color: white;
+}
+
+.watchlist-filters button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Movie Grid */
+.watchlist-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fill,
+        minmax(230px, 1fr)
+    );
+    gap: 25px;
+}
+
+.watchlist-item {
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid #292929;
+    border-radius: 12px;
+    background: #191919;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.watchlist-item:hover {
+    transform: translateY(-4px);
+    border-color: #555;
+}
+
+/* Movie Actions */
+.watchlist-item__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    padding: 12px;
+}
+
+.watchlist-item__actions button {
+    flex: 1;
+    min-width: 0;
+    padding: 10px 8px;
+    border: 1px solid #444;
+    border-radius: 7px;
+    background: #252525;
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.watchlist-item__actions button:hover {
+    border-color: #e50914;
+    background: #e50914;
+}
+
+.watchlist-item__actions button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.watchlist-item__actions .remove-button {
+    flex: 0 0 auto;
+    border-color: #6b2525;
+    color: #ff8585;
+}
+
+.watchlist-item__actions .remove-button:hover {
+    background: #b80710;
+    color: white;
+}
+
+/* Empty State and Loading */
+.watchlist-empty {
+    padding: 65px 20px;
+    border: 1px dashed #383838;
+    border-radius: 14px;
+    background: #151515;
+    text-align: center;
+}
+
+.watchlist-empty div {
+    margin-bottom: 15px;
+    font-size: 45px;
+}
+
+.watchlist-empty h2 {
+    margin: 0 0 12px;
+    color: white;
+    font-size: 24px;
+}
+
+.watchlist-empty p {
+    margin: 0;
+    color: #999;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Error Message */
+.watchlist-error {
+    margin: 0 0 22px;
+    padding: 13px 16px;
+    border: 1px solid #702b30;
+    border-radius: 8px;
+    background: #291416;
+    color: #ff858b;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .watchlist-page {
+        padding: 30px 20px;
+    }
+
+    .watchlist-grid {
+        grid-template-columns: repeat(
+            auto-fill,
+            minmax(190px, 1fr)
+        );
+        gap: 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    .watchlist-page {
+        padding: 25px 15px;
+    }
+
+    .watchlist-summary {
+        gap: 10px;
+    }
+
+    .watchlist-summary div {
+        padding: 15px 10px;
+    }
+
+    .watchlist-summary strong {
+        font-size: 24px;
+    }
+
+    .watchlist-summary span {
+        font-size: 12px;
+    }
+
+    .watchlist-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .watchlist-filters {
+        gap: 8px;
+    }
+
+    .watchlist-filters button {
+        padding: 9px 13px;
+        font-size: 12px;
+    }
+}
